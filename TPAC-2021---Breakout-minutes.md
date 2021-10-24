@@ -9,6 +9,7 @@
 
 [issue 152](https://github.com/w3c/gamepad/pull/152) 
 
+<pre>
 MR: Gamepad API is polling API currently, with some limited events
 ...some events were proposed for axis events early
 ...But nothing landed in the spec gamepad
@@ -28,16 +29,17 @@ MR: we plan to flush onbutton button up and requestAnimationFrame
 ...But now we might want to combine them into a single event or maybe two
 ...We'd really like to get some feedback on how many events we need.
 ...BM: button up ,button up, and the axis because they wanted to move the cursor
-...<cross talk> ... they need to do things like diagonal, to activate menus up and to the right.
+...< cross talk > ... they need to do things like diagonal, to activate menus up and to the right.
 MR: that's all I have from this for now
 RG: Any signal from Mozilla
 RG: any other interest from the other implementers? Wonder if Mozilla is interested?
 BM: this might be useful to the iOS version of Safari
 MC: We can got and chat to the webkit directly if need be, over on their Slack channels.
-
+</pre>
 [Preview](https://pr-preview.s3.amazonaws.com/w3c/gamepad/pull/152.html) | [Diff](https://pr-preview.s3.amazonaws.com/w3c/gamepad/152/bde81c8...059111d.html)
 
 ## Proposed Haptics API
+<pre>
 BM: we are ready to start sharing it
 ...It's currently in an origin trial
 ...Plan is to move into the WICG initially to get feedback. 
@@ -59,14 +61,16 @@ BM: So you play waveform function into actuators.
 MR: how close are you to having a draft?
 BM: a couple of weeks
 MC: if you need any early review, please reach out.
+</pre>
 
 ## Issue triage
+<pre>
 MR: Chromium might need to make a breaking change to switch to live object.
 MR: It would be good change Firefox side
 MR: On the Firefox side, the objects are kept alive so long as you don't call getGamepads() again
 MR: Ben, you had mentioned about HID integration... the current Gamepad API
-<cross-talk>
+< cross-talk >
 BM: We want to make sure we can do HID cross OS, so talking to various teams about that.
 MR: That's all the topics I wanted to discuss. Any one else have anything else?
-
+</pre>
 Meeting adjourned!
